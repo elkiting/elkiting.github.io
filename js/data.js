@@ -129,7 +129,7 @@ const ACTIVITIES = [
       "Mengoordinasikan informasi jadwal, tugas, serta kegiatan kebersamaan angkatan.",
     ],
     // Isi dengan path lokal (misal: "assets/dok-komti.jpg") atau URL gambar/link Google Drive
-    docUrl: "",
+    docUrl: "assets/dok-komti.jpg",
     docCaption: "Dokumentasi kegiatan & koordinasi sebagai Komandan Tingkat Sistem Informasi '26.",
     docPlaceholderPath: "assets/dok-komti.jpg",
   },
@@ -144,7 +144,7 @@ const ACTIVITIES = [
       "Terlibat dalam aktivitas pengenalan dan pendampingan organisasi di bawah Divisi Internal HIMAKOM.",
       "Menjalani masa keikutsertaan selama 3 bulan sejak 7 Agustus 2026 hingga 7 November 2026.",
     ],
-    docUrl: "",
+    docUrl: "assets/dok-himakom-internal.jpg",
     docCaption: "Dokumentasi kegiatan Adapter HIMAKOM (Himpunan Mahasiswa Ilmu Komputer) Divisi Internal.",
     docPlaceholderPath: "assets/dok-himakom-internal.jpg",
   },
@@ -158,7 +158,7 @@ const ACTIVITIES = [
     details: [
       "Mendukung kelancaran operasional dan kebutuhan teknis/lapangan terutama didepartemen 3 divisi mobile legends selama periode 25 Oktober hingga 22 November 2026."
     ],
-    docUrl: "",
+    docUrl: "assets/dok-volunteer-css.jpg",
     docCaption: "Dokumentasi keikutsertaan sebagai volunteer pada Computer Science Showdown.",
     docPlaceholderPath: "assets/dok-volunteer-css.jpg",
   },
